@@ -1453,6 +1453,7 @@ Currently, there are **79 protocols** with a total of 433 resources.
 are listed once here instead of under every protocol they support. |
 | Detailed page | [multi-protocol.md](protocols/multi-protocol.md) |
 ### Tools
+- [EU C&I BESS Grid Reference](https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference) - Open engineering reference datasets for European industrial BESS grid compliance (VDE-AR-N 4105/4110, TOR Erzeuger, VSE), CAN/RS485 BMS pairing compatibility, and ADR transport classifications
 - [OIDA](https://github.com/f0rw4rd/oida) - NetExec-like CLI for OT/ICS assessments with one command shape across protocols, read-only by default
 
 ---
