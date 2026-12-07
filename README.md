@@ -26,7 +26,7 @@ remarks or contributions.
 ## Contents
 
 
-Currently, there are **79 protocols** with a total of 433 resources.
+Currently, there are **79 protocols** with a total of 434 resources.
 - [ADS](#ads)
 - [ANSI-C12.22](#ansi-c1222)
 - [Art-Net](#art-net)
@@ -1453,6 +1453,7 @@ Currently, there are **79 protocols** with a total of 433 resources.
 are listed once here instead of under every protocol they support. |
 | Detailed page | [multi-protocol.md](protocols/multi-protocol.md) |
 ### Tools
+- [guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) - Zero-dependency offline Python CLI covering ISO 11898-1 CAN-FD frame decoding, CycloneDDS/RTPS XML preflight validation, and safety-gated telemetry replay for Unitree robots
 - [OIDA](https://github.com/f0rw4rd/oida) - NetExec-like CLI for OT/ICS assessments with one command shape across protocols, read-only by default
 
 ---
